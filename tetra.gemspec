@@ -60,7 +60,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "clamp", "~> 1.5"
   spec.add_dependency "json_pure", ">= 2.6.3", "< 2.9.0"
   spec.add_dependency "logger", "~> 1.7"
-  spec.add_dependency "rexml", ">= 3.2.9", "< 3.5.0"
-  spec.add_dependency "rubyzip", "~> 3.4"
+  spec.add_dependency "rexml", ">= 3.2.9", "<= 3.5.3"
+  spec.add_dependency "rubyzip", "~> 3.10"
   spec.add_dependency "text", "~> 1.3"
 end
