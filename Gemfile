@@ -12,7 +12,7 @@ gem "rubocop-rspec", "~> 3.11"
 gem "simplecov", "~> 1.3"
 gem "simplecov-cobertura", "~> 4.0"
 gem "vcr", "~> 6.4"
-gem "webmock", "~> 4.0"
+gem "webmock", "~> 6.0"
 
 # See tetra.gemspec
 gemspec
